@@ -1,0 +1,12 @@
+.venv/
+.env
+.git/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+data/
+vector_db/
+chat_history/
+*.zip
+
+!.env.example
